@@ -1,0 +1,71 @@
+trigger:
+  branches:
+    include:
+      - main
+
+pool:
+  vmImage: ubuntu-latest
+
+variables:
+  resourceGroup: rg-minisites
+  appName: portfolio
+  serviceConnection: sc-minisites
+
+stages:
+  - stage: Infra
+    displayName: Deploy Infrastructure
+    jobs:
+      - job: Bicep
+        displayName: Deploy Bicep
+        steps:
+          - task: AzureCLI@2
+            displayName: Deploy Static Web App (Bicep)
+            inputs:
+              azureSubscription: $(serviceConnection)
+              scriptType: bash
+              scriptLocation: inlineScript
+              inlineScript: |
+                az deployment group create \
+                  --resource-group $(resourceGroup) \
+                  --template-file infra/main.bicep \
+                  --parameters appName=$(appName) \
+                  --mode Incremental
+
+  - stage: Build
+    displayName: Build & Deploy App
+    dependsOn: Infra
+    jobs:
+      - job: BuildAndDeploy
+        displayName: Build React app and deploy
+        steps:
+          - task: NodeTool@0
+            displayName: Setup Node.js
+            inputs:
+              versionSpec: '22.x'
+
+          - script: npm ci
+            displayName: Install dependencies
+
+          - script: npm run build
+            displayName: Build
+
+          - task: AzureCLI@2
+            displayName: Get Static Web App deployment token
+            inputs:
+              azureSubscription: $(serviceConnection)
+              scriptType: bash
+              scriptLocation: inlineScript
+              inlineScript: |
+                token=$(az staticwebapp secrets list \
+                  --name $(appName) \
+                  --resource-group $(resourceGroup) \
+                  --query "properties.apiKey" -o tsv)
+                echo "##vso[task.setvariable variable=SWA_TOKEN;issecret=true]$token"
+
+          - task: AzureStaticWebApp@0
+            displayName: Deploy to Azure Static Web App
+            inputs:
+              app_location: '/'
+              output_location: 'dist'
+              azure_static_web_apps_api_token: $(SWA_TOKEN)
+              skip_app_build: true

@@ -1,0 +1,31 @@
+.site-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1.5rem 2rem;
+  background: #1e1e2e;
+  border: 1px solid #313244;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #cdd6f4;
+  transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+  min-width: 140px;
+}
+
+.site-card:hover {
+  border-color: #89b4fa;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(137, 180, 250, 0.15);
+}
+
+.site-card-emoji {
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+.site-card-name {
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-align: center;
+}

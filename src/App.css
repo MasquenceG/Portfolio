@@ -1,0 +1,99 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4rem 1.5rem;
+  gap: 4rem;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  max-width: 640px;
+}
+
+.hero-title {
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  font-weight: 700;
+  color: #cdd6f4;
+  margin: 0 0 0.25rem;
+}
+
+.hero-subtitle {
+  font-size: clamp(1rem, 3vw, 1.4rem);
+  color: #89b4fa;
+  margin: 0 0 1.25rem;
+  font-weight: 500;
+}
+
+.hero-description {
+  color: #a6adc8;
+  line-height: 1.7;
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* Sections */
+.section {
+  width: 100%;
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.section-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #89b4fa;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0;
+}
+
+/* Skills */
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+.skill-chip {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 1rem;
+  background: #1e1e2e;
+  border: 1px solid #313244;
+  border-radius: 999px;
+  color: #cdd6f4;
+  font-size: 0.9rem;
+}
+
+/* Sites */
+.sites-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+/* Footer */
+.footer {
+  margin-top: auto;
+  padding-top: 2rem;
+}
+
+.footer a {
+  color: #6c7086;
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition: color 0.2s;
+}
+
+.footer a:hover {
+  color: #89b4fa;
+}
