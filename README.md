@@ -26,15 +26,20 @@ export const sites: Site[] = [
 
 ## Déploiement
 
-La pipeline Azure DevOps (`azure-pipelines.yml`) se déclenche sur chaque push sur `main` et enchaîne deux stages :
+Deux pipelines Azure DevOps distinctes :
 
-1. **Infra** — déploie `infra/main.bicep` sur le resource group `rg-minisites` via la service connection `sc-minisites`. Crée ou met à jour la Static Web App (idempotent).
-2. **Build & Deploy** — installe les dépendances, build avec Vite, déploie le dossier `dist/` sur la Static Web App.
+### `pipeline-infra.yml` — Infrastructure
+
+Déclenchement manuel. Déploie `infra/main.bicep` sur le resource group `rg-minisites` via la service connection `sc-minisites`. Crée ou met à jour la Static Web App (idempotent). À lancer une fois au départ, puis uniquement si l'infra change.
+
+### `pipeline-deploy.yml` — Application
+
+Se déclenche automatiquement sur chaque push sur `main`. Installe les dépendances, build avec Vite, récupère le token de déploiement et pousse le dossier `dist/` sur la Static Web App.
 
 ### Prérequis Azure DevOps
 
 - Service connection **`sc-minisites`** avec le rôle Contributor sur **`rg-minisites`**
-- Pipeline créé dans Azure DevOps en pointant sur `azure-pipelines.yml`
+- Les deux pipelines créées dans Azure DevOps en pointant respectivement sur `pipeline-infra.yml` et `pipeline-deploy.yml`
 
 ## Structure
 

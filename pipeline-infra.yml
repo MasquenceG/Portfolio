@@ -1,0 +1,26 @@
+trigger: none
+
+pool:
+  vmImage: ubuntu-latest
+
+variables:
+  resourceGroup: rg-minisites
+  appName: portfolio
+  serviceConnection: sc-minisites
+
+jobs:
+  - job: Bicep
+    displayName: Deploy Static Web App (Bicep)
+    steps:
+      - task: AzureCLI@2
+        displayName: Deploy Bicep
+        inputs:
+          azureSubscription: $(serviceConnection)
+          scriptType: bash
+          scriptLocation: inlineScript
+          inlineScript: |
+            az deployment group create \
+              --resource-group $(resourceGroup) \
+              --template-file infra/main.bicep \
+              --parameters appName=$(appName) \
+              --mode Incremental
