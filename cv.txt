@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - Maxence GAUTIER</title>
+    <link rel="icon" type="image/jpeg" href="https://media.licdn.com/dms/image/v2/C4D03AQF14APvwY7Ftw/profile-displayphoto-shrink_100_100/profile-displayphoto-shrink_100_100/0/1595516471903?e=1773273600&v=beta&t=SHL3bHRgkXgHM030n2wbU1fd6ur4JIbASgqyt73mFec">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+
+        .cv-container {
+            width: 210mm;
+            margin: 0 auto;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* ===== HEADER ===== */
+        .cv-header {
+            display: grid;
+            grid-template-columns: 1fr 150px;
+            align-items: center;
+            gap: 30px;
+            padding: 30px;
+            background-color: #f8f9fa;
+        }
+
+        /* Left column - Personal info + Title */
+        .header-left {
+            text-align: left;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .header-left h1 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 5px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .header-left h2 {
+            font-size: 16px;
+            font-weight: 600;
+            color: #3498db;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 12px;
+        }
+
+        .header-left p {
+            font-size: 12px;
+            color: #555;
+            line-height: 1.6;
+            margin: 3px 0;
+        }
+
+        .header-left .label {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        /* Right column - Photo */
+        .header-right {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+        }
+
+        .header-right img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #2c3e50;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+
+        /* ===== MAIN CONTENT ===== */
+        .cv-content {
+            flex: 1;
+            padding: 30px;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .section-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #2c3e50;
+            background-color: white;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #2c3e50;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .entry {
+            margin-bottom: 15px;
+        }
+
+        .entry-title {
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 3px;
+        }
+
+        .entry-subtitle {
+            font-style: italic;
+            color: #7f8c8d;
+            margin-bottom: 5px;
+            font-size: 12px;
+        }
+
+        .entry-description {
+            color: #555;
+            margin-bottom: 5px;
+            text-align: justify;
+        }
+
+        ul {
+            margin-left: 20px;
+            color: #555;
+        }
+
+        ul li {
+            margin-bottom: 5px;
+        }
+
+        /* ===== PDF PRINTING ===== */
+        @media print {
+            body {
+                background-color: white;
+                padding: 0;
+                margin: 0;
+            }
+
+            .cv-container {
+                box-shadow: none;
+                width: 100%;
+                height: auto;
+                margin: 0;
+                padding: 0;
+            }
+
+            .cv-content {
+                overflow-y: visible;
+                padding: 20px;
+            }
+
+            .cv-header {
+                display: flex !important;
+                flex-direction: row !important;
+                align-items: center !important;
+                justify-content: space-between !important;
+                gap: 30px;
+                page-break-after: avoid;
+                padding: 30px;
+            }
+
+            .header-left,
+            .header-right {
+                text-align: left !important;
+                justify-self: auto !important;
+                padding: 0 !important;
+            }
+
+            .header-right {
+                order: 0 !important;
+                width: auto !important;
+            }
+
+            .header-left h1 {
+                white-space: normal !important;
+                overflow: visible !important;
+                text-overflow: unset !important;
+            }
+
+            .section {
+                page-break-inside: avoid;
+            }
+
+            @page {
+                size: A4;
+                margin: 6mm;
+            }
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .cv-container {
+                width: 100%;
+                height: auto;
+            }
+
+            .cv-header {
+                grid-template-columns: 1fr;
+                gap: 15px;
+                padding: 20px;
+                display: flex;
+                flex-direction: column;
+            }
+
+            .header-right {
+                order: -1;
+            }
+
+            .header-left,
+            .header-right {
+                justify-self: center;
+                text-align: center;
+                padding: 0;
+            }
+
+            .header-right h2 {
+                text-align: center;
+            }
+
+            .cv-content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <!-- HEADER -->
+        <div class="cv-header">
+            <!-- Left: Name, Title and Personal Information -->
+            <div class="header-left">
+                <h1>Maxence GAUTIER</h1>
+                <h2>Full Stack Engineer</h2>
+                <p><span class="label">Email:</span> maxence.b.gautier@gmail.com <span class="label">Phone:</span> +33 6 51 89 31 58</p>
+                <p><span class="label">LinkedIn:</span> <a href="https://www.linkedin.com/in/maxence-gautier-mg/" target="_blank" style="color: #3498db; text-decoration: none;">maxence-gautier-mg</a></p>
+            </div>
+
+            <!-- Right: Photo -->
+            <div class="header-right">
+                <img src="https://media.licdn.com/dms/image/v2/C4D03AQF14APvwY7Ftw/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1595516471903?e=1782345600&v=beta&t=AJQaD62GIk_CWZll9Zxr9S-fjqUxFD1HT22cbo8GdZA" alt="Photo Maxence GAUTIER">
+            </div>
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <div class="cv-content">
+            
+            <!-- Section: About -->
+            <p class="entry-description" style="margin-bottom: 30px;">
+                Full-Stack Engineer with 4 years of experience building scalable applications, from backend architecture to polished frontend interfaces. 
+                Engineering graduate (CTI-accredited), I focus on clean code, performance, and delivering real impact. 
+                Proactive and product-minded, I enjoy taking ownership and shipping features that matter.
+            </p>
+
+            <!-- Section: Experience -->
+            <div class="section">
+                <div class="section-title">Professional Experience</div>
+                <div class="section-content">
+                    <div class="entry">
+                        <div class="entry-title">Full Stack Engineer</div>
+                        <div class="entry-subtitle">Squaremiled | September 2023 - Present</div>
+                        <p class="entry-description">
+                            Full-stack .NET / React Engineer working on data-driven enterprise applications. 
+                            Designing and implementing complex business logic, workflows, and status calculations using .NET and SQL. 
+                            Building REST APIs consumed by React TypeScript frontends, and developing background services and CLI tools for asynchronous processing with MassTransit. 
+                            Implementing end-to-end testing using Playwright (.NET & TypeScript) to ensure reliability and quality. 
+                            Collaborate with cross-functional teams, implement secure and scalable solutions, and contribute to technical decisions and documentation.
+                        </p>
+                    </div>
+                    <div class="entry">
+                        <div class="entry-title">Full Stack Engineer</div>
+                        <div class="entry-subtitle">Commissariat à l'énergie atomique et aux énergies alternatives | September 2021 - September 2023</div>
+                        <p class="entry-description">
+                            Apprenticeship in the information and communication technology department of the French Atomic Energy Commission (Public sector). 
+                            Development of several tools for the services and laboratories of the Marcoule center.
+                        </p>
+                    </div>
+                    <div class="entry">
+                        <div class="entry-title">Full Stack Engineer</div>
+                        <div class="entry-subtitle">Banque de Luxembourg | March 2023 - June 2023</div>
+                        <p class="entry-description">
+                            Foreign mission. Development of a micro-frontend application portal in Angular communicating with Java Spring Boot APIs.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section: Education -->
+            <div class="section">
+                <div class="section-title">Education</div>
+                <div class="section-content">
+                    <div class="entry">
+                        <div class="entry-title">Diplôme d'ingénieur, Digital services engineering</div>
+                        <div class="entry-subtitle">ESIGELEC : École d'ingénieurs-es généralistes | 2023</div>
+                    </div>
+                </div>                
+                <div class="section-content">
+                    <div class="entry">
+                        <div class="entry-title">DUT, Génie industriel et maintenance</div>
+                        <div class="entry-subtitle">Université de Reims Champagne-Ardenne | 2019</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section: Skills -->
+            <div class="section">
+                <div class="section-title">Skills</div>
+                <div class="section-content">
+                    <div class="entry">
+                        <p class="entry-description">C#, .NET, SQL (SQL Server, Azure SQL, Oracle), React (JavaScript, TypeScript), Entity Framework Core, Azure DevOps, MSTest, Playwright (C#, TypeScript), Git, Docker, OAuth, Flutter, MAUI</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section: Languages -->
+            <div class="section">
+                <div class="section-title">Languages</div>
+                <div class="section-content">
+                    <div class="entry">
+                        <p class="entry-description">French (native), English (professional proficiency)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

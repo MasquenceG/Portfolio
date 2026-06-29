@@ -5,8 +5,8 @@ pool:
 
 variables:
   resourceGroup: rg-minisites
-  appName: portfolio
-  serviceConnection: sc-minisites
+  appName: swa-portfolio
+  serviceConnection: rg-minisites
 
 jobs:
   - job: Bicep
