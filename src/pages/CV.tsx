@@ -1,4 +1,5 @@
 import './CV.css'
+import avatar from '../assets/avatar.jpg'
 
 export default function CV() {
   return (
@@ -18,7 +19,7 @@ export default function CV() {
           </div>
           <div className="cv-header-right">
             <img
-              src="/avatar.jpg"
+              src={avatar}
               alt="Maxence GAUTIER"
             />
           </div>
