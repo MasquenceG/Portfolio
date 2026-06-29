@@ -1,0 +1,209 @@
+.cv-page {
+  min-height: 100vh;
+  background: #f5f5f5;
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+.cv-container {
+  width: 210mm;
+  max-width: 100%;
+  background: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* Header */
+.cv-header {
+  display: grid;
+  grid-template-columns: 1fr 150px;
+  align-items: center;
+  gap: 30px;
+  padding: 30px;
+  background: #f8f9fa;
+}
+
+.cv-header-left h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 5px;
+}
+
+.cv-header-left h2 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #3498db;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
+.cv-header-left p {
+  font-size: 12px;
+  color: #555;
+  line-height: 1.6;
+  margin: 3px 0;
+}
+
+.cv-header-left .label {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.cv-header-left a {
+  color: #3498db;
+  text-decoration: none;
+}
+
+.cv-header-right img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #2c3e50;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Content */
+.cv-content {
+  padding: 30px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.cv-summary {
+  color: #555;
+  margin-bottom: 30px;
+  text-align: justify;
+}
+
+.cv-section {
+  margin-bottom: 25px;
+}
+
+.cv-section-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #2c3e50;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid #2c3e50;
+  margin-bottom: 15px;
+  padding-bottom: 2px;
+}
+
+.cv-entry {
+  margin-bottom: 15px;
+}
+
+.cv-entry-title {
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 3px;
+}
+
+.cv-entry-subtitle {
+  font-style: italic;
+  color: #7f8c8d;
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.cv-entry p {
+  color: #555;
+  text-align: justify;
+}
+
+/* Actions bar */
+.cv-actions {
+  display: flex;
+  gap: 1rem;
+  width: 210mm;
+  max-width: 100%;
+  justify-content: space-between;
+}
+
+.cv-back-btn,
+.cv-print-btn {
+  padding: 0.5rem 1.25rem;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  cursor: pointer;
+  text-decoration: none;
+  border: none;
+  font-family: inherit;
+}
+
+.cv-back-btn {
+  background: #e2e8f0;
+  color: #2c3e50;
+}
+
+.cv-back-btn:hover {
+  background: #cbd5e1;
+}
+
+.cv-print-btn {
+  background: #2c3e50;
+  color: white;
+}
+
+.cv-print-btn:hover {
+  background: #3d5166;
+}
+
+/* Print */
+@media print {
+  .cv-page {
+    background: white;
+    padding: 0;
+  }
+
+  .cv-actions {
+    display: none;
+  }
+
+  .cv-container {
+    box-shadow: none;
+    width: 100%;
+  }
+
+  .cv-header {
+    background: white;
+    padding-bottom: 10px;
+  }
+
+  .cv-content {
+    padding-top: 10px;
+  }
+
+  @page {
+    size: A4;
+    margin: 6mm;
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .cv-header {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .cv-header-right {
+    order: -1;
+    display: flex;
+    justify-content: center;
+  }
+
+  .cv-content {
+    padding: 20px;
+  }
+}

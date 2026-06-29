@@ -1,5 +1,8 @@
 .page {
   min-height: 100vh;
+  background: #11111b;
+  color: #cdd6f4;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -31,7 +34,24 @@
   color: #a6adc8;
   line-height: 1.7;
   font-size: 1rem;
-  margin: 0;
+  margin: 0 0 1.5rem;
+}
+
+.hero-cv-btn {
+  display: inline-block;
+  padding: 0.6rem 1.4rem;
+  background: #89b4fa;
+  color: #11111b;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.hero-cv-btn:hover {
+  background: #b4d0ff;
+  transform: translateY(-2px);
 }
 
 /* Sections */
@@ -71,6 +91,55 @@
   border-radius: 999px;
   color: #cdd6f4;
   font-size: 0.9rem;
+}
+
+/* Experience */
+.xp-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.xp-entry {
+  background: #1e1e2e;
+  border: 1px solid #313244;
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+}
+
+.xp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.2rem;
+}
+
+.xp-title {
+  font-weight: 600;
+  color: #cdd6f4;
+  font-size: 1rem;
+}
+
+.xp-period {
+  font-size: 0.8rem;
+  color: #6c7086;
+  white-space: nowrap;
+}
+
+.xp-company {
+  color: #89b4fa;
+  font-size: 0.85rem;
+  margin-bottom: 0.6rem;
+}
+
+.xp-desc {
+  color: #a6adc8;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin: 0;
 }
 
 /* Sites */
