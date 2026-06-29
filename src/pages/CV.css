@@ -72,8 +72,10 @@
 
 /* Content */
 .cv-content {
-  padding-top: 10px !important;
-  padding: 30px;
+  padding-top: 10px;
+  padding-right: 30px;
+  padding-left: 30px;
+  padding-bottom: 30px;
   font-size: 13px;
   line-height: 1.6;
 }
