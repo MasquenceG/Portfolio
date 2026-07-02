@@ -41,7 +41,7 @@ export default function App() {
   return (
     <div className="page">
       <header className="hero">
-        <h1 className="hero-title">Maxence Gautier</h1>
+        <h1 className="hero-title">Maxence GAUTIER</h1>
         <p className="hero-subtitle">Full Stack & Cloud Engineer</p>
         <p className="hero-description">
           4 ans d'expérience à concevoir et déployer des applications modernes — du backend .NET
