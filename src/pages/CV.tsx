@@ -38,7 +38,7 @@ export default function CV() {
 
             <div className="cv-entry">
               <div className="cv-entry-title">Full Stack Engineer</div>
-              <div className="cv-entry-subtitle">Squaremiled · September 2023 – Present</div>
+              <div className="cv-entry-subtitle">Squaremiled · September 2023 - Present</div>
               <p>
                 Full-stack .NET / React Engineer working on data-driven enterprise applications.
                 Designing and implementing complex business logic, workflows, and status calculations using .NET and SQL.
@@ -51,7 +51,7 @@ export default function CV() {
 
             <div className="cv-entry">
               <div className="cv-entry-title">Full Stack Engineer</div>
-              <div className="cv-entry-subtitle">CEA (Commissariat à l'énergie atomique) · September 2021 – September 2023</div>
+              <div className="cv-entry-subtitle">CEA (Commissariat à l'énergie atomique) · September 2021 - September 2023</div>
               <p>
                 Apprenticeship in the ICT department of the French Atomic Energy Commission (public sector).
                 Development of several tools for the services and laboratories of the Marcoule center.
@@ -60,7 +60,7 @@ export default function CV() {
 
             <div className="cv-entry">
               <div className="cv-entry-title">Full Stack Engineer — Foreign Mission</div>
-              <div className="cv-entry-subtitle">Banque de Luxembourg · March 2023 – June 2023</div>
+              <div className="cv-entry-subtitle">Banque de Luxembourg · March 2023 - June 2023</div>
               <p>
                 Development of a micro-frontend application portal in Angular communicating with Java Spring Boot APIs.
               </p>

@@ -17,21 +17,21 @@ const experiences = [
   {
     title: 'Full Stack Engineer',
     company: 'Squaremiled',
-    period: 'Sept. 2023 – Présent',
+    period: 'Sept. 2023 - Présent',
     description:
       'Applications data-driven .NET / React en entreprise. APIs REST, services background avec MassTransit, tests E2E Playwright, et contributions aux décisions techniques.',
   },
   {
     title: 'Full Stack Engineer',
     company: 'CEA — Marcoule',
-    period: 'Sept. 2021 – Sept. 2023',
+    period: 'Sept. 2021 - Sept. 2023',
     description:
       "Alternance au sein du département informatique du Commissariat à l'énergie atomique. Développement d'outils internes pour les laboratoires du centre de Marcoule.",
   },
   {
     title: 'Full Stack Engineer — Mission',
     company: 'Banque de Luxembourg',
-    period: 'Mars 2023 – Juin 2023',
+    period: 'Mars 2023 - Juin 2023',
     description:
       'Portail micro-frontend Angular communiquant avec des APIs Java Spring Boot.',
   },
@@ -48,7 +48,10 @@ export default function App() {
           aux pipelines CI/CD Azure, en passant par les frontends React et l'infra as-code.
           Diplômé ingénieur ESIGELEC.
         </p>
-        <a href="/cv" className="hero-cv-btn">Voir mon CV →</a>
+        <div className="hero-links">
+          <a href="/cv" className="hero-cv-btn">CV</a>
+          <a href="https://www.linkedin.com/in/maxence-gautier-mg" target="_blank" rel="noopener noreferrer" className="hero-linkedin-btn">LinkedIn</a>
+        </div>
       </header>
 
       <section className="section">
