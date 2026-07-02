@@ -49,7 +49,6 @@ jobs:
       - task: AzureStaticWebApp@0
         displayName: Deploy to Azure Static Web App
         inputs:
-          app_location: '/'
-          output_location: 'dist'
+          app_location: 'dist'
           azure_static_web_apps_api_token: $(SWA_TOKEN)
           skip_app_build: true
