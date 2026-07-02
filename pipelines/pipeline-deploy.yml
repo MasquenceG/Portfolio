@@ -1,4 +1,14 @@
-trigger: none
+trigger:
+  branches:
+    include:
+      - main
+  paths:
+    include:
+      - src
+      - public
+      - index.html
+      - package.json
+      - vite.config.ts
 
 pool:
   vmImage: ubuntu-latest
