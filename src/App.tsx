@@ -24,7 +24,7 @@ const experiences = [
     company: 'Squaremiled',
     period: 'Sept. 2023 - Present',
     description:
-      'Development and maintenance of data-driven .NET / React applications on SQL Server. Complex business logic, REST APIs, async processing with MassTransit, E2E testing with Playwright. Contributing to technical decisions and documentation.',
+      'Full Stack consulting across enterprise clients — including a tax compliance platform (PwC) generating high volumes of XML and Excel deliverables for tax authorities worldwide, stored on SharePoint. Complex business logic, .NET / React on SQL Server, REST APIs, async processing with MassTransit, E2E testing with Playwright. Contributing to technical decisions and documentation.',
   },
   {
     title: 'Full Stack Engineer - Apprenticeship',
