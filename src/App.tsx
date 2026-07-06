@@ -23,13 +23,13 @@ const experiences = [
   },
   {
     title: 'Full Stack Engineer',
-    company: 'CEA — Marcoule',
+    company: 'CEA - Marcoule',
     period: 'Sept. 2021 - Sept. 2023',
     description:
       "Alternance au sein du département informatique du Commissariat à l'énergie atomique. Développement d'outils internes pour les laboratoires du centre de Marcoule.",
   },
   {
-    title: 'Full Stack Engineer — Mission',
+    title: 'Full Stack Engineer',
     company: 'Banque de Luxembourg',
     period: 'Mars 2023 - Juin 2023',
     description:
@@ -44,7 +44,7 @@ export default function App() {
         <h1 className="hero-title">Maxence GAUTIER</h1>
         <p className="hero-subtitle">Full Stack & Cloud Engineer</p>
         <p className="hero-description">
-          4 ans d'expérience à concevoir et déployer des applications modernes — du backend .NET
+          4 ans d'expérience à concevoir et déployer des applications modernes - du backend .NET
           aux pipelines CI/CD Azure, en passant par les frontends React et l'infra as-code.
           Diplômé ingénieur ESIGELEC.
         </p>
