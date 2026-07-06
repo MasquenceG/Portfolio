@@ -36,15 +36,16 @@ export default function CV() {
             <h3 className="cv-section-title">Professional Experience</h3>
 
             <div className="cv-entry">
-              <div className="cv-entry-title">Full Stack Engineer</div>
+              <div className="cv-entry-title">Full Stack Engineer — PwC (via Squaremiled)</div>
               <div className="cv-entry-subtitle">Squaremiled · September 2023 - Present</div>
               <p>
-                Full-stack .NET / React Engineer working on data-driven enterprise applications.
-                Designing and implementing complex business logic, workflows, and status calculations using .NET and SQL.
+                Full-stack .NET / React Engineer on a tax compliance platform for PwC.
+                The application generates high volumes of XML and Excel deliverables during busy season,
+                submitted to tax authorities worldwide. Output files are managed and distributed through SharePoint.
+                Designing complex business logic, workflows, and status calculations using .NET and SQL Server.
                 Building REST APIs consumed by React TypeScript frontends, and developing background services and CLI
                 tools for asynchronous processing with MassTransit. Implementing end-to-end testing using Playwright
-                (.NET & TypeScript). Collaborate with cross-functional teams, implement secure and scalable solutions,
-                and contribute to technical decisions and documentation.
+                (.NET & TypeScript). Contributing to technical decisions and documentation.
               </p>
             </div>
 
