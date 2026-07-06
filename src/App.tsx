@@ -3,37 +3,41 @@ import { SiteCard } from './components/SiteCard'
 import './App.css'
 
 const skills = [
-  { label: 'C# / .NET', icon: '⚙️' },
+  { label: 'C# / .NET Core', icon: '⚙️' },
+  { label: 'ASP.NET / Web API', icon: '🌐' },
+  { label: 'SQL Server / SSRS / SSIS', icon: '🗄️' },
   { label: 'TypeScript / React', icon: '⚛️' },
-  { label: 'Azure', icon: '☁️' },
-  { label: 'SQL Server / Azure SQL', icon: '🗄️' },
-  { label: 'DevOps / CI-CD', icon: '🔄' },
-  { label: 'Infrastructure as Code', icon: '🏗️' },
+  { label: 'Azure & Azure DevOps', icon: '☁️' },
+  { label: 'Entity Framework Core', icon: '🔗' },
+  { label: 'CI/CD & Pipelines', icon: '🔄' },
+  { label: 'Infrastructure as Code (Bicep)', icon: '🏗️' },
   { label: 'Docker', icon: '🐳' },
-  { label: 'Playwright', icon: '🎭' },
+  { label: 'E2E Testing (Playwright)', icon: '🎭' },
+  { label: 'PowerShell', icon: '💻' },
+  { label: 'Git', icon: '🌿' },
 ]
 
 const experiences = [
   {
     title: 'Full Stack Engineer',
     company: 'Squaremiled',
-    period: 'Sept. 2023 - Présent',
+    period: 'Sept. 2023 - Present',
     description:
-      'Applications data-driven .NET / React en entreprise. APIs REST, services background avec MassTransit, tests E2E Playwright, et contributions aux décisions techniques.',
+      'Development and maintenance of data-driven .NET / React applications on SQL Server. Complex business logic, REST APIs, async processing with MassTransit, E2E testing with Playwright. Contributing to technical decisions and documentation.',
   },
   {
-    title: 'Full Stack Engineer',
+    title: 'Full Stack Engineer - Apprenticeship',
     company: 'CEA - Marcoule',
     period: 'Sept. 2021 - Sept. 2023',
     description:
-      "Alternance au sein du département informatique du Commissariat à l'énergie atomique. Développement d'outils internes pour les laboratoires du centre de Marcoule.",
+      'ICT department of the French Atomic Energy Commission. Built internal business tools (desktop & web) in a Microsoft environment — C#, SQL Server, Azure DevOps.',
   },
   {
-    title: 'Full Stack Engineer',
+    title: 'Full Stack Engineer - External Mission',
     company: 'Banque de Luxembourg',
-    period: 'Mars 2023 - Juin 2023',
+    period: 'Mar. 2023 - Jun. 2023',
     description:
-      'Portail micro-frontend Angular communiquant avec des APIs Java Spring Boot.',
+      'Micro-frontend application portal in a banking environment, integrating back-end APIs within a cross-functional team.',
   },
 ]
 
@@ -44,9 +48,9 @@ export default function App() {
         <h1 className="hero-title">Maxence GAUTIER</h1>
         <p className="hero-subtitle">Full Stack & Cloud Engineer</p>
         <p className="hero-description">
-          4 ans d'expérience à concevoir et déployer des applications modernes - du backend .NET
-          aux pipelines CI/CD Azure, en passant par les frontends React et l'infra as-code.
-          Diplômé ingénieur ESIGELEC.
+          4 years of experience building and shipping modern applications — from .NET backends
+          and Azure CI/CD pipelines to React frontends and infrastructure as code.
+          Engineering graduate from ESIGELEC.
         </p>
         <div className="hero-links">
           <a href="/cv" className="hero-cv-btn">CV</a>
@@ -55,7 +59,7 @@ export default function App() {
       </header>
 
       <section className="section">
-        <h2 className="section-title">Compétences</h2>
+        <h2 className="section-title">Skills</h2>
         <div className="skills-grid">
           {skills.map((s) => (
             <div key={s.label} className="skill-chip">
@@ -67,7 +71,7 @@ export default function App() {
       </section>
 
       <section className="section">
-        <h2 className="section-title">Expérience</h2>
+        <h2 className="section-title">Experience</h2>
         <div className="xp-list">
           {experiences.map((xp) => (
             <div key={xp.company} className="xp-entry">
@@ -84,7 +88,7 @@ export default function App() {
 
       {sites.length > 0 && (
         <section className="section">
-          <h2 className="section-title">Projets</h2>
+          <h2 className="section-title">Projects</h2>
           <div className="sites-grid">
             {sites.map((site) => (
               <SiteCard key={site.url} site={site} />

@@ -26,7 +26,7 @@ export default function CV() {
 
         <div className="cv-content">
           <p className="cv-summary">
-            Full-Stack Engineer with 4 years of experience building scalable applications, from backend architecture
+            Full-Stack Engineer with 5 years of experience building scalable applications, from backend architecture
             to polished frontend interfaces. Engineering graduate (CTI-accredited), I focus on clean code,
             performance, and delivering real impact. Proactive and product-minded, I enjoy taking ownership and
             shipping features that matter.
