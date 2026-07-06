@@ -13,6 +13,7 @@ const skills = [
   { label: 'Infrastructure as Code (Bicep)', icon: '🏗️' },
   { label: 'Docker', icon: '🐳' },
   { label: 'E2E Testing (Playwright)', icon: '🎭' },
+  { label: 'SharePoint / SPFx', icon: '📁' },
   { label: 'PowerShell', icon: '💻' },
   { label: 'Git', icon: '🌿' },
 ]
@@ -53,7 +54,7 @@ export default function App() {
           Engineering graduate from ESIGELEC.
         </p>
         <div className="hero-links">
-          <a href="/cv" className="hero-cv-btn">CV</a>
+          <a href="/cv" className="hero-cv-btn">Download my CV</a>
           <a href="https://www.linkedin.com/in/maxence-gautier-mg" target="_blank" rel="noopener noreferrer" className="hero-linkedin-btn">LinkedIn</a>
         </div>
       </header>
@@ -98,7 +99,7 @@ export default function App() {
       )}
 
       <footer className="footer">
-        <a href="mailto:maxence.gautier@squaremiled.com">maxence.gautier@squaremiled.com</a>
+        <a href="mailto:maxence.b.gautier@gmail.com">maxence.b.gautier@gmail.com</a>
       </footer>
     </div>
   )

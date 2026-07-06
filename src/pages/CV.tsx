@@ -84,7 +84,7 @@ export default function CV() {
             <h3 className="cv-section-title">Skills</h3>
             <div className="cv-entry">
               <p>C#, .NET, SQL (SQL Server, Azure SQL, Oracle), React (TypeScript), Entity Framework Core,
-                Azure DevOps, Bicep, MSTest, Playwright (C# & TypeScript), Git, Docker, OAuth, Flutter, MAUI</p>
+                Azure DevOps, Bicep, MSTest, Playwright (C# & TypeScript), Git, Docker, SharePoint / SPFx, OAuth, Flutter, MAUI</p>
             </div>
           </section>
 
