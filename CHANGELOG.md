@@ -1,0 +1,8 @@
+# Changelog
+
+## 2026-12-17
+
+- Dépôt migré d'Azure DevOps vers GitHub (`MasquenceG/Portfolio`, public, historique complet).
+- Publication sur GitHub Pages : https://masquenceg.github.io/Portfolio/ (workflow `.github/workflows/deploy-pages.yml`, push sur `master`).
+- Base Vite configurable par `BASE_PATH` ; lien et route `/cv`, avatar et retour à l'accueil passent par `import.meta.env.BASE_URL`.
+- Ajout de `CLAUDE.md`, `ROADMAP.md` et `CHANGELOG.md`.

@@ -54,7 +54,7 @@ export default function App() {
           Engineering graduate from ESIGELEC.
         </p>
         <div className="hero-links">
-          <a href="/cv" className="hero-cv-btn">Download my CV</a>
+          <a href={`${import.meta.env.BASE_URL}cv`} className="hero-cv-btn">Download my CV</a>
           <a href="https://www.linkedin.com/in/maxence-gautier-mg" target="_blank" rel="noopener noreferrer" className="hero-linkedin-btn">LinkedIn</a>
         </div>
       </header>

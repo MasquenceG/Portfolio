@@ -24,7 +24,13 @@ export const sites: Site[] = [
 ]
 ```
 
-## Déploiement
+## Déploiement GitHub Pages
+
+En ligne sur **https://masquenceg.github.io/Portfolio/**, publié par `.github/workflows/deploy-pages.yml` à chaque push sur `master` : build Vite avec `BASE_PATH=/Portfolio/`, puis `index.html` copié en `404.html` pour que `/cv` fonctionne en accès direct.
+
+Les liens internes et les fichiers de `public/` passent par `import.meta.env.BASE_URL`, pour marcher à la racine (local, Azure) comme sous `/Portfolio/`.
+
+## Déploiement Azure
 
 Deux pipelines Azure DevOps distinctes :
 

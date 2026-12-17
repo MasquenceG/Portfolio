@@ -18,7 +18,7 @@ export default function CV() {
           </div>
           <div className="cv-header-right">
             <img
-              src="/avatar.jpg"
+              src={`${import.meta.env.BASE_URL}avatar.jpg`}
               alt="Maxence GAUTIER"
             />
           </div>
@@ -99,7 +99,7 @@ export default function CV() {
       </div>
 
       <div className="cv-actions">
-        <a href="/" className="cv-back-btn">← Back</a>
+        <a href={import.meta.env.BASE_URL} className="cv-back-btn">← Back</a>
         <button className="cv-print-btn" onClick={() => window.print()}>Print / Save PDF</button>
       </div>
     </div>
