@@ -16,7 +16,7 @@ Pas de Node sur la machine : tout passe par Docker.
 
 ## Déploiement
 
-- **GitHub Pages** (repo `MasquenceG/Portfolio`, public) : `.github/workflows/deploy-pages.yml` build à chaque push sur `master` avec `BASE_PATH=/Portfolio/`, copie `index.html` en `404.html` pour que `/cv` marche en accès direct → https://masquenceg.github.io/Portfolio/.
+- **GitHub Pages** (repo `MasquenceG/Portfolio`, public) : `.github/workflows/deploy-pages.yml` build à chaque push sur `master`, copie `index.html` en `404.html` pour que `/cv` marche en accès direct → https://portfolio.masquence.fr/.
 - **Azure** (historique) : Static Web App dans `rg-minisites`, via `pipelines/pipeline-infra.yml` et `pipelines/pipeline-deploy.yml` (Azure DevOps).
 - Règle de base : `vite.config.ts` lit `base` dans `BASE_PATH` (`/` par défaut). Liens internes et fichiers de `public/` toujours préfixés par `import.meta.env.BASE_URL`, jamais `href="/..."` en dur.
 
